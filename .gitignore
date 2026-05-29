@@ -1,0 +1,4 @@
+.gitignore
+dataset_pokemon.csv
+env_ia
+__pycache__
